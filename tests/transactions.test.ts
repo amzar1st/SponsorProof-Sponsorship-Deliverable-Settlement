@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {executionState} from '../src/chain';
+import type {GenLayerTransaction} from 'genlayer-js/types';
+const check=(lifecycle:unknown,execution:string|undefined,expected:string)=>assert.equal(executionState({lifecycle,txExecutionResultName:execution} as GenLayerTransaction),expected);
+check({state:'processing',phase:'proposing'},undefined,'Pending: proposing');
+check({state:'decided',outcome:'accepted'},'FINISHED_WITH_RETURN','Accepted; awaiting finality');
+check({state:'finalized',outcome:'accepted'},'FINISHED_WITH_RETURN','Finalized');
+check({state:'finalized',outcome:'accepted'},'FINISHED_WITH_ERROR','Failed: FINISHED_WITH_ERROR');
+check({state:'decided',outcome:'undetermined'},'NOT_VOTED','Failed: undetermined');
+check({state:'decided',outcome:'validators-timeout'},undefined,'Failed: validators-timeout');
+check({state:'canceled'},undefined,'Canceled');
+check({state:'finalized'},undefined,'Finalized; execution unverified');
+check({state:'processing',phase:'proposing'},'FINISHED_WITH_ERROR','Pending: proposing');
+console.log('9 transaction lifecycle regressions passed.');
+process.exit();

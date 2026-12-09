@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-09T04:04:53.035Z",
+  "network": "GenLayer Studionet",
+  "chain_id": 61999,
+  "contract": "0xfB0564228b9c85fD31309fc5c774cC9e949f4617",
+  "campaigns": [
+    {
+      "id": 1,
+      "approved": false,
+      "challenge_seconds": 60,
+      "created_at": 1796789079,
+      "creator": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "expires_at": 1796875261,
+      "outcome": "UNVERIFIABLE",
+      "refunded": "0",
+      "released": "0",
+      "requirements": [
+        {
+          "amount": "400000000000000000",
+          "challenge": "",
+          "challenged": false,
+          "duration": 0,
+          "observations": [],
+          "review_until": 0,
+          "settled": false,
+          "status": "UNVERIFIABLE",
+          "text": "The visible page explicitly states Example Domain."
+        },
+        {
+          "amount": "300000000000000000",
+          "challenge": "",
+          "challenged": false,
+          "duration": 0,
+          "observations": [],
+          "review_until": 0,
+          "settled": false,
+          "status": "UNVERIFIABLE",
+          "text": "The visible page explicitly attributes sponsorship to SponsorProof."
+        },
+        {
+          "amount": "300000000000000000",
+          "challenge": "",
+          "challenged": false,
+          "duration": 120,
+          "observations": [],
+          "review_until": 0,
+          "settled": false,
+          "status": "UNVERIFIABLE",
+          "text": "The visible page explicitly states Example Domain."
+        }
+      ],
+      "sponsor": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "title": "SponsorProof live evidence lifecycle",
+      "url": "https://example.org"
+    }
+  ]
+}
