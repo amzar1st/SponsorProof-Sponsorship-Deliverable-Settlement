@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-09T15:22:59.700Z",
+  "hash": "0x0d0325030643ab43fad558bcf9afffe44f48b09e330b1302edcfbb0435f839d9",
+  "network": "GenLayer Studionet",
+  "chain_id": 61999,
+  "status": "FINALIZED",
+  "lifecycle": {
+    "state": "finalized",
+    "outcome": "accepted"
+  },
+  "execution": "FINISHED_WITH_RETURN",
+  "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+  "to": "0x7900c752f15A5010925fbBfD20ca0D838462F643",
+  "value": "undefined",
+  "triggered_transactions": [],
+  "leaders": [
+    {
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "eq_outputs": {},
+      "execution_result": "SUCCESS"
+    },
+    {
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "execution_result": "SUCCESS"
+    }
+  ],
+  "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  }
+}

@@ -1,5 +1,5 @@
-export const CONTRACT = '0xfB0564228b9c85fD31309fc5c774cC9e949f4617' as const;
-export const DEPLOYMENT_TX = '0xc856bc1097e2b9e09ce11913fb2337aa4236f062e6813d425e9d77454fd29811';
+export const CONTRACT = '0x7900c752f15A5010925fbBfD20ca0D838462F643' as const;
+export const DEPLOYMENT_TX = '0xf324b4ed24383767360224a09a78c5c6d26c3596f533feb0dca403051c1ed8dd';
 export const STUDIO = `https://studio.genlayer.com/contracts?import-contract=${CONTRACT}`;
 export const EXPLORER = 'https://explorer-studio.genlayer.com';
 export const REPOSITORY = 'https://github.com/amzar1st/SponsorProof-Sponsorship-Deliverable-Settlement';

@@ -22,6 +22,9 @@ export function executionState(tx:GenLayerTransaction):string {
   const life=tx.lifecycle;
   if(life.state==='canceled')return 'Canceled';
   if(life.state==='processing')return 'Pending: '+life.phase;
+  // Studio value-only Send records have no validator execution or decision.
+  const native = tx as GenLayerTransaction & {value_credited?: boolean};
+  if(life.state==='finalized' && tx.txExecutionResultName==='NOT_VOTED' && tx.from_address?.toLowerCase()===CONTRACT.toLowerCase() && typeof native.value_credited==='boolean')return native.value_credited?'Finalized transfer; credited':'Finalized transfer; credit unverified';
   if(tx.txExecutionResultName && tx.txExecutionResultName !== 'NOT_VOTED' && tx.txExecutionResultName !== 'FINISHED_WITH_RETURN')return 'Failed: '+tx.txExecutionResultName;
   if(life.outcome && life.outcome!=='accepted')return 'Failed: '+life.outcome;
   if(life.state==='finalized')return tx.txExecutionResultName==='FINISHED_WITH_RETURN'?'Finalized':'Finalized; execution unverified';

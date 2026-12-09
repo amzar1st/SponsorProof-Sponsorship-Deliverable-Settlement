@@ -1,0 +1,8 @@
+{
+  "project": "SponsorProof",
+  "network": "GenLayer Studionet",
+  "chain_id": 61999,
+  "contract": "0x7900c752f15A5010925fbBfD20ca0D838462F643",
+  "deployment_transaction": "0xf324b4ed24383767360224a09a78c5c6d26c3596f533feb0dca403051c1ed8dd",
+  "source_sha256": "9c2d383cbc558b36e8d9c3470103028a538c602928ac823fd52ecfc73e32eb96"
+}

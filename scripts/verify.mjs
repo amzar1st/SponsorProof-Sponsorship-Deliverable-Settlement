@@ -2,7 +2,7 @@ import {createClient} from 'genlayer-js';
 import {studionet} from 'genlayer-js/chains';
 import fs from 'node:fs';
 const client=createClient({chain:studionet});
-const contract='0xfB0564228b9c85fD31309fc5c774cC9e949f4617';
+const contract='0x7900c752f15A5010925fbBfD20ca0D838462F643';
 const count=Number(await client.readContract({address:contract,functionName:'get_count',args:[]}));
 const campaigns=[];for(let id=1;id<=count;id++){const c=JSON.parse(await client.readContract({address:contract,functionName:'get_campaign',args:[String(id)]}));campaigns.push({id,...c})}
 const report={checked_at:new Date().toISOString(),network:'GenLayer Studionet',chain_id:61999,contract,campaigns};

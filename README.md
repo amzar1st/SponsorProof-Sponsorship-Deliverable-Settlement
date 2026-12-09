@@ -5,9 +5,9 @@
 SponsorProof gives sponsors and creators an immutable, jointly approved checklist. GenLayer validators retrieve public article or newsletter archive text, evaluate each requirement, preserve quotations and SHA-256 snapshots, and reach consensus before deterministic escrow settlement.
 
 - Website: https://sponsorproof.wirymink515.chatgpt.site
-- Contract: [`0xfB0564228b9c85fD31309fc5c774cC9e949f4617`](https://explorer-studio.genlayer.com/address/0xfB0564228b9c85fD31309fc5c774cC9e949f4617)
+- Contract: [`0x7900c752f15A5010925fbBfD20ca0D838462F643`](https://explorer-studio.genlayer.com/address/0x7900c752f15A5010925fbBfD20ca0D838462F643)
 - Network: **GenLayer Studionet**, chain **61999**, RPC `https://studio.genlayer.com/api`
-- [Open contract in Studio](https://studio.genlayer.com/contracts?import-contract=0xfB0564228b9c85fD31309fc5c774cC9e949f4617)
+- [Open contract in Studio](https://studio.genlayer.com/contracts?import-contract=0x7900c752f15A5010925fbBfD20ca0D838462F643)
 - [Verification evidence](docs/TESTING.md) · [Security model](docs/SECURITY.md) · [Submission text](docs/SUBMISSION.md)
 
 ## Trust problem
@@ -50,7 +50,7 @@ genvm-lint check contracts/sponsorproof.py
 node scripts/verify.mjs
 ```
 
-`npm test` executes actual Python contract code with isolated GenVM boundaries and transaction lifecycle tests. Mocked tests are not proof of deployed consensus; see the evidence report for live checks.
+`npm test` executes actual Python contract code with isolated GenVM boundaries and transaction lifecycle tests. Mocked tests are not proof of deployed consensus; see the evidence report for live checks. Both live demo campaigns are fully settled: 0.7 GEN released, 0.301 GEN refunded, four finalized credited transfers, and zero contract balance. The suite includes 17 contract cases and 11 lifecycle checks.
 
 ## Source map
 
@@ -70,3 +70,9 @@ node scripts/verify.mjs
 This is a development deployment using simulated GEN. Do not use real funds. Studio state can reset. Sampling cannot prove continuous publication; invisible placement, private delivery and audience metrics are outside scope. Settlement records transfer emission separately from recipient credit. No upgrade/admin withdrawal exists. Unilateral challenge abuse is bounded to one challenge per requirement but can still delay or cause a refund if rechecking is not completed. See [SECURITY.md](docs/SECURITY.md).
 
 MIT licensed.
+
+## Verified demo
+
+![SponsorProof settled campaign workspace](docs/evidence/overview.jpg)
+
+[Download the 512×512 portal logo](public/logo.png). The complete submission text and exact transaction links are in [docs/SUBMISSION.md](docs/SUBMISSION.md).

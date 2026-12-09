@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {executionState} from '../src/chain';
+import {CONTRACT} from '../src/config';
 import type {GenLayerTransaction} from 'genlayer-js/types';
 const check=(lifecycle:unknown,execution:string|undefined,expected:string)=>assert.equal(executionState({lifecycle,txExecutionResultName:execution} as GenLayerTransaction),expected);
 check({state:'processing',phase:'proposing'},undefined,'Pending: proposing');
@@ -11,5 +12,7 @@ check({state:'decided',outcome:'validators-timeout'},undefined,'Failed: validato
 check({state:'canceled'},undefined,'Canceled');
 check({state:'finalized'},undefined,'Finalized; execution unverified');
 check({state:'processing',phase:'proposing'},'FINISHED_WITH_ERROR','Pending: proposing');
-console.log('9 transaction lifecycle regressions passed.');
+assert.equal(executionState({lifecycle:{state:'finalized',outcome:'undetermined'},txExecutionResultName:'NOT_VOTED',from_address:CONTRACT,value_credited:true} as unknown as GenLayerTransaction),'Finalized transfer; credited');
+assert.equal(executionState({lifecycle:{state:'finalized',outcome:'undetermined'},txExecutionResultName:'NOT_VOTED',from_address:CONTRACT,value_credited:false} as unknown as GenLayerTransaction),'Finalized transfer; credit unverified');
+console.log('11 transaction lifecycle regressions passed.');
 process.exit();

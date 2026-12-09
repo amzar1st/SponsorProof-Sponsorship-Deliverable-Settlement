@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-09T15:20:46.162Z",
+  "contract": "0x7900c752f15A5010925fbBfD20ca0D838462F643",
+  "source_sha256": "9c2d383cbc558b36e8d9c3470103028a538c602928ac823fd52ecfc73e32eb96",
+  "campaign_1": {
+    "outcome": "PARTIALLY_FULFILLED",
+    "released_wei": "700000000000000000",
+    "refunded_wei": "300000000000000000",
+    "all_settled": true,
+    "sampled_observation_times": [
+      1796810496,
+      1796810841,
+      1796810968
+    ],
+    "sampled_span_seconds": 472
+  },
+  "campaign_2": {
+    "refunded_wei": "1000000000000000",
+    "all_settled": true
+  },
+  "automated_python_cases": 17,
+  "automated_lifecycle_checks": 11,
+  "balance_caveat": "Studio creator balance includes an additional 1 GEN increase of untraced origin; use finalized credited Send transactions as transfer proof. Session sponsor balance increased by exactly 0.001 GEN. Contract ending balance is zero."
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-09T10:09:56.933Z",
+  "contract": "0x7900c752f15A5010925fbBfD20ca0D838462F643",
+  "method": "settle",
+  "args": [
+    "1",
+    2
+  ],
+  "blocked": true,
+  "error": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.",
+  "verified_guard": false,
+  "note": "SDK surfaced a generic parameter/execution error; this is not counted as proof of the settlement guard. Local guard regressions and deployed challenge state are documented separately."
+}

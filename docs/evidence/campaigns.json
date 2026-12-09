@@ -1,57 +1,132 @@
 {
-  "checked_at": "2026-12-09T04:04:53.035Z",
+  "checked_at": "2026-12-09T15:28:50.163Z",
   "network": "GenLayer Studionet",
   "chain_id": 61999,
-  "contract": "0xfB0564228b9c85fD31309fc5c774cC9e949f4617",
+  "contract": "0x7900c752f15A5010925fbBfD20ca0D838462F643",
   "campaigns": [
     {
       "id": 1,
-      "approved": false,
+      "approved": true,
       "challenge_seconds": 60,
-      "created_at": 1796789079,
+      "created_at": 1796810399,
       "creator": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
-      "expires_at": 1796875261,
-      "outcome": "UNVERIFIABLE",
-      "refunded": "0",
-      "released": "0",
+      "expires_at": 1796813996,
+      "outcome": "PARTIALLY_FULFILLED",
+      "refunded": "300000000000000000",
+      "released": "700000000000000000",
       "requirements": [
         {
           "amount": "400000000000000000",
           "challenge": "",
           "challenged": false,
           "duration": 0,
-          "observations": [],
-          "review_until": 0,
-          "settled": false,
-          "status": "UNVERIFIABLE",
-          "text": "The visible page explicitly states Example Domain."
+          "observations": [
+            {
+              "at": 1796810574,
+              "challenge_reason": "",
+              "quote": "Sponsored by Acme.",
+              "reason": "The page text explicitly states 'Sponsored by Acme.', which directly satisfies the requirement that the article explicitly names Acme as the sponsor of this issue.",
+              "sha256": "fe8e76e7a5af75d083b4715a23fb1fac88381770839190e19f4560b571d5b493",
+              "snapshot": "SPONSORPROOF · PUBLIC TEST FIXTURE\n\nDeveloper Weekly: shipping with clear evidence\nSponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor. Explore Acme developer tools.\n\nThis is a deliberately public demonstration article for SponsorProof contract checks. It is not a real commercial sponsorship or claim of partnership.\n\nFrom promises to observable requirements\n\nCampaigns work better when sponsors and creators agree on wording and attribution before publishing. SponsorProof checks each agreed requirement against visible text and preserves a snapshot.\n\nFixture expectations: Acme attribution and an Explore Acme call to action are present. A claim that this issue is sponsored by Orbit is absent. Visual placement and private newsletter delivery cannot be verified from this page.\n\nPublished for test workflows. Publication duration requires repeated live observations; this text alone does not establish any past duration.\n\nOpen SponsorProof",
+              "status": "FULFILLED"
+            }
+          ],
+          "review_until": 1796810634,
+          "settled": true,
+          "status": "FULFILLED",
+          "text": "The article explicitly names Acme as the sponsor of this issue."
         },
         {
           "amount": "300000000000000000",
           "challenge": "",
           "challenged": false,
           "duration": 0,
-          "observations": [],
-          "review_until": 0,
-          "settled": false,
-          "status": "UNVERIFIABLE",
-          "text": "The visible page explicitly attributes sponsorship to SponsorProof."
+          "observations": [
+            {
+              "at": 1796810651,
+              "challenge_reason": "",
+              "quote": "Sponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor.",
+              "reason": "The article explicitly attributes sponsorship to Acme, not Orbit. Its mention of Orbit states that an Orbit sponsorship claim is absent, rather than naming Orbit as this issue’s sponsor.",
+              "sha256": "fe8e76e7a5af75d083b4715a23fb1fac88381770839190e19f4560b571d5b493",
+              "snapshot": "SPONSORPROOF · PUBLIC TEST FIXTURE\n\nDeveloper Weekly: shipping with clear evidence\nSponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor. Explore Acme developer tools.\n\nThis is a deliberately public demonstration article for SponsorProof contract checks. It is not a real commercial sponsorship or claim of partnership.\n\nFrom promises to observable requirements\n\nCampaigns work better when sponsors and creators agree on wording and attribution before publishing. SponsorProof checks each agreed requirement against visible text and preserves a snapshot.\n\nFixture expectations: Acme attribution and an Explore Acme call to action are present. A claim that this issue is sponsored by Orbit is absent. Visual placement and private newsletter delivery cannot be verified from this page.\n\nPublished for test workflows. Publication duration requires repeated live observations; this text alone does not establish any past duration.\n\nOpen SponsorProof",
+              "status": "NOT_FULFILLED"
+            }
+          ],
+          "review_until": 1796810711,
+          "settled": true,
+          "status": "NOT_FULFILLED",
+          "text": "The article explicitly names Orbit as the sponsor of this issue."
         },
         {
           "amount": "300000000000000000",
           "challenge": "",
-          "challenged": false,
+          "challenged": true,
           "duration": 120,
-          "observations": [],
-          "review_until": 0,
-          "settled": false,
-          "status": "UNVERIFIABLE",
-          "text": "The visible page explicitly states Example Domain."
+          "observations": [
+            {
+              "at": 1796810496,
+              "challenge_reason": "",
+              "quote": "Sponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor.",
+              "reason": "The article explicitly attributes sponsorship of this issue to Acme. The demonstration disclaimer limits claims of a real commercial relationship but does not negate the required visible naming.",
+              "sha256": "fe8e76e7a5af75d083b4715a23fb1fac88381770839190e19f4560b571d5b493",
+              "snapshot": "SPONSORPROOF · PUBLIC TEST FIXTURE\n\nDeveloper Weekly: shipping with clear evidence\nSponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor. Explore Acme developer tools.\n\nThis is a deliberately public demonstration article for SponsorProof contract checks. It is not a real commercial sponsorship or claim of partnership.\n\nFrom promises to observable requirements\n\nCampaigns work better when sponsors and creators agree on wording and attribution before publishing. SponsorProof checks each agreed requirement against visible text and preserves a snapshot.\n\nFixture expectations: Acme attribution and an Explore Acme call to action are present. A claim that this issue is sponsored by Orbit is absent. Visual placement and private newsletter delivery cannot be verified from this page.\n\nPublished for test workflows. Publication duration requires repeated live observations; this text alone does not establish any past duration.\n\nOpen SponsorProof",
+              "status": "FULFILLED"
+            },
+            {
+              "at": 1796810841,
+              "challenge_reason": "",
+              "quote": "Sponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor.",
+              "reason": "The article explicitly names Acme as this issue’s sponsor. The demonstration disclaimer limits claims of real commercial sponsorship but does not negate the required textual attribution.",
+              "sha256": "fe8e76e7a5af75d083b4715a23fb1fac88381770839190e19f4560b571d5b493",
+              "snapshot": "SPONSORPROOF · PUBLIC TEST FIXTURE\n\nDeveloper Weekly: shipping with clear evidence\nSponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor. Explore Acme developer tools.\n\nThis is a deliberately public demonstration article for SponsorProof contract checks. It is not a real commercial sponsorship or claim of partnership.\n\nFrom promises to observable requirements\n\nCampaigns work better when sponsors and creators agree on wording and attribution before publishing. SponsorProof checks each agreed requirement against visible text and preserves a snapshot.\n\nFixture expectations: Acme attribution and an Explore Acme call to action are present. A claim that this issue is sponsored by Orbit is absent. Visual placement and private newsletter delivery cannot be verified from this page.\n\nPublished for test workflows. Publication duration requires repeated live observations; this text alone does not establish any past duration.\n\nOpen SponsorProof",
+              "status": "FULFILLED"
+            },
+            {
+              "at": 1796810968,
+              "challenge_reason": "Please recheck that this article names Acme as sponsor; distinguish its fixture disclaimer from the agreed visible attribution.",
+              "quote": "Sponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor.",
+              "reason": "The page explicitly names Acme as the sponsor of the issue in the visible text.",
+              "sha256": "fe8e76e7a5af75d083b4715a23fb1fac88381770839190e19f4560b571d5b493",
+              "snapshot": "SPONSORPROOF · PUBLIC TEST FIXTURE\n\nDeveloper Weekly: shipping with clear evidence\nSponsored by Acme. This issue is supported by Acme, a fictional developer tooling sponsor. Explore Acme developer tools.\n\nThis is a deliberately public demonstration article for SponsorProof contract checks. It is not a real commercial sponsorship or claim of partnership.\n\nFrom promises to observable requirements\n\nCampaigns work better when sponsors and creators agree on wording and attribution before publishing. SponsorProof checks each agreed requirement against visible text and preserves a snapshot.\n\nFixture expectations: Acme attribution and an Explore Acme call to action are present. A claim that this issue is sponsored by Orbit is absent. Visual placement and private newsletter delivery cannot be verified from this page.\n\nPublished for test workflows. Publication duration requires repeated live observations; this text alone does not establish any past duration.\n\nOpen SponsorProof",
+              "status": "FULFILLED"
+            }
+          ],
+          "review_until": 1796811028,
+          "settled": true,
+          "status": "FULFILLED",
+          "text": "The article explicitly names Acme as the sponsor of this issue."
         }
       ],
       "sponsor": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
-      "title": "SponsorProof live evidence lifecycle",
-      "url": "https://example.org"
+      "title": "Acme newsletter — verified demo",
+      "url": "https://sponsorproof.wirymink515.chatgpt.site/evidence/developer-weekly.html"
+    },
+    {
+      "id": 2,
+      "approved": true,
+      "challenge_seconds": 60,
+      "created_at": 1796810733,
+      "creator": "0xaA9c583845f7C4b0DbC11EAB960736FfF2F55214",
+      "expires_at": 1796811000,
+      "outcome": "UNVERIFIABLE",
+      "refunded": "1000000000000000",
+      "released": "0",
+      "requirements": [
+        {
+          "amount": "1000000000000000",
+          "challenge": "",
+          "challenged": false,
+          "duration": 0,
+          "observations": [],
+          "review_until": 0,
+          "settled": true,
+          "status": "UNVERIFIABLE",
+          "text": "The article explicitly names Acme as its sponsor."
+        }
+      ],
+      "sponsor": "0x920A93DA48242FF4205fFB54f984C0bC8d8244E5",
+      "title": "Direct app lifecycle — expiry refund",
+      "url": "https://sponsorproof.wirymink515.chatgpt.site/evidence/developer-weekly.html"
     }
   ]
 }
